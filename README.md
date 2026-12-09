@@ -1,3 +1,5 @@
+> **Fork note:** This repository is a fork of [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents). The upstream documentation below is preserved; see the upstream repository for current releases and support.
+
 <p align="center">
   <img src="tradingagents/assets/tauric-logo.svg" width="60%" alt="Tauric Research">
 </p>
